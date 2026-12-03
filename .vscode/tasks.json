@@ -7,7 +7,7 @@
             "type": "shell",
             "command": "C:/msys64/ucrt64/bin/g++",
             "args": [
-                "src/main.cpp",
+                "${file}",
                 "src/glad.c",
                 "-Iinclude",
                 "-IC:/msys64/ucrt64/include",
@@ -16,7 +16,7 @@
                 "-lopengl32",
                 "-lgdi32",
                 "-o",
-                "OpenGLTest.exe"
+                "${fileDirname}/${fileBasenameNoExtension}.exe"
             ],
             "options": {
                 "cwd": "${workspaceFolder}",
@@ -29,6 +29,32 @@
                 "kind": "build",
                 "isDefault": true
             }
+        },
+        
+{
+    "label": "Build Legacy OpenGL (GLAD 2)",
+    "type": "shell",
+    "command": "C:/msys64/ucrt64/bin/g++",
+    "args": [
+        "src/triangle.cpp",
+        "src/gl.c",
+        "-Iinclude_legacy",
+        "-IC:/msys64/ucrt64/include",
+        "-LC:/msys64/ucrt64/lib",
+        "-lglfw3",
+        "-lopengl32",
+        "-lgdi32",
+        "-o",
+        "triangle.exe"
+    ],
+    "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+            "PATH": "C:/msys64/ucrt64/bin;${env:PATH}"
         }
+    },
+    "problemMatcher": ["$gcc"]
+}
+
     ]
 }
