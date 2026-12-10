@@ -1,6 +1,12 @@
+# Compiled files
 *.exe
+*.out
 *.o
 *.obj
+main
+triangle
+dda_algorithm
+
+# IDE
 .idea/
-Thumbs.db
-.DS_Store
+.vscode/
