@@ -22,7 +22,8 @@ OpenGL-Practice/
 ├── src/
 │   ├── main.c
 │   ├── triangle.c
-│   └── dda_algorithm.c
+│   ├── dda_algorithm.c
+│   └── boundary_fill.c
 ├── .gitignore
 └── README.md
 ```
@@ -34,6 +35,7 @@ OpenGL-Practice/
 | `main.c` | Main OpenGL practice program |
 | `triangle.c` | Triangle rendering using OpenGL |
 | `dda_algorithm.c` | DDA line drawing algorithm |
+| `boundary_fill.c` | 4-connected boundary-fill algorithm |
 
 ## Development Environment
 
